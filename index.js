@@ -1,5 +1,8 @@
 let num = Number(prompt("Enter Your Number"));
-if(num >= 90){
+if(num > 100){
+    alert("Invalid number")
+}
+else if(num >= 90){
     alert("A+")
 }
 else if(num >= 80){
